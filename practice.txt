@@ -1,0 +1,5 @@
+GitHub 练习：
+- Repository 保存项目文件
+- Commit 记录一次修改
+- Branch 用来隔离尝试
+- Pull Request 用来讨论并审查修改
